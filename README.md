@@ -75,17 +75,3 @@ src/
   lib.rs    núcleo: fila, ordenação, regras e testes
   main.rs   interface de comandos (clap)
 ```
-
-## Autor
-
-**Mario Toda Ribeiro**, desenvolvedor de soluções digitais em Fortaleza, CE.
-
-- Portfólio: [mariotoda.github.io](https://mariotoda.github.io)
-- LinkedIn: [linkedin.com/in/mariotodaribeiro](https://www.linkedin.com/in/mariotodaribeiro)
-- GitHub: [github.com/MarioToda](https://github.com/MarioToda)
-
----
-
-*Order management CLI written in Rust as a language exploration project:
-deadline-and-priority queue, delivery check-off and operation stats, with
-serde persistence, clap interface, unit tests and CI.*
